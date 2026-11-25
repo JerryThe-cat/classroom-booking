@@ -1,0 +1,17 @@
+frame=000 detections=2 confirmed=0 infer=80.9ms max_conf=0.831
+frame=001 detections=2 confirmed=2 infer=91.5ms max_conf=0.780
+frame=002 detections=1 confirmed=2 infer=56.8ms max_conf=0.834
+frame=003 detections=1 confirmed=2 infer=83.0ms max_conf=0.815
+frame=004 detections=1 confirmed=2 infer=72.4ms max_conf=0.793
+frame=005 detections=1 confirmed=2 infer=90.2ms max_conf=0.647
+frame=006 detections=1 confirmed=2 infer=75.1ms max_conf=0.813
+frame=007 detections=1 confirmed=2 infer=64.2ms max_conf=0.825
+frame=008 detections=1 confirmed=2 infer=81.9ms max_conf=0.876
+frame=009 detections=1 confirmed=2 infer=85.3ms max_conf=0.846
+frame=010 detections=1 confirmed=2 infer=73.1ms max_conf=0.856
+frame=011 detections=1 confirmed=2 infer=85.3ms max_conf=0.838
+frame=012 detections=1 confirmed=1 infer=87.7ms max_conf=0.820
+frame=013 detections=1 confirmed=1 infer=84.5ms max_conf=0.865
+frame=014 detections=1 confirmed=1 infer=98.2ms max_conf=0.825
+frame=015 detections=1 confirmed=1 infer=83.3ms max_conf=0.784
+SUMMARY {"frames": 16, "minCount": 0, "maxCount": 2, "finalCount": 1, "maxDetections": 2, "maxConfidence": 0.8764, "avgInferMs": 80.8, "source": "0", "detector": "opencv", "model": "yolov8n.onnx"}

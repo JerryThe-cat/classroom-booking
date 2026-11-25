@@ -1,0 +1,24 @@
+配置摘要：
+{
+  "backend_url": "http://127.0.0.1:18080",
+  "device_id": "cam-check",
+  "source": "0",
+  "detector": "mock",
+  "model_path": "<ai-camera>\\models\\yolov8n.onnx",
+  "source_mode": "REAL",
+  "inference_interval_seconds": 2.0,
+  "report_interval_seconds": 0.0,
+  "track_timeout_seconds": 8.0,
+  "min_hits_to_confirm": 2,
+  "dry_run": false
+}
+后端设备配置：
+{
+  "classroomId": 4,
+  "roomNo": "A101",
+  "seatCount": 96,
+  "reportIntervalSeconds": 30.0,
+  "staleAfterSeconds": 300,
+  "serverTime": "2026-11-24T22:02:19+08:00"
+}
+检查通过：设备凭据有效，可以启动摄像头客户端。

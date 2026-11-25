@@ -1,0 +1,38 @@
+python.exe : 2026-11-24 23:37:19 INFO    ai_camera - �豸���ã�����=A101(4) ��λ��=96 �����ϱ����=30.0s ���ݹ���=300s
+所在位置 行:1 字符: 268
++ ... lyContinue; & "D:\Python313\python.exe" "$ws\live_camera_e2e.py" *> " ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-11-24 23:3...0s ���ݹ���=300s:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-11-24 23:37:19 INFO    ai_camera.detector - �Ѽ��� OpenCV DNN ģ�� yolov8n.onnx�����=(0,)�����Ŷ�=0.35��
+2026-11-24 23:37:20 INFO    ai_camera.video - ��ƵԴ�Ѵ򿪣�camera:0����� DSHOW��
+2026-11-24 23:37:20 INFO    ai_camera - ����ͷ�ͻ��������source=0 detector=opencv mode=REAL reportInterval=2.0s
+2026-11-24 23:37:21 INFO    ai_camera - ������֡��headCount=0 seatCount=96 occupancyRate=0.00% source=REAL
+2026-11-24 23:37:21 INFO    ai_camera.reporter - �ϱ��ɹ� sequence=1795534640424 headCount=0 recordId=1 currentUpdated=Tr
+ue
+2026-11-24 23:37:23 INFO    ai_camera - ������֡��headCount=1 seatCount=96 occupancyRate=1.04% source=REAL
+2026-11-24 23:37:23 INFO    ai_camera.reporter - �ϱ��ɹ� sequence=1795534640425 headCount=1 recordId=2 currentUpdated=Tr
+ue
+2026-11-24 23:37:26 INFO    ai_camera - ������֡��headCount=1 seatCount=96 occupancyRate=1.04% source=REAL
+2026-11-24 23:37:26 INFO    ai_camera.reporter - �ϱ��ɹ� sequence=1795534640426 headCount=1 recordId=3 currentUpdated=Tr
+ue
+2026-11-24 23:37:28 INFO    ai_camera - ������֡��headCount=1 seatCount=96 occupancyRate=1.04% source=REAL
+2026-11-24 23:37:28 INFO    ai_camera - �ﵽ����֡������ 16���˳�
+2026-11-24 23:37:28 INFO    ai_camera.reporter - �ϱ��ɹ� sequence=1795534640427 headCount=1 recordId=4 currentUpdated=Tr
+ue
+2026-11-24 23:37:29 INFO    ai_camera.video - ��ƵԴ���ͷţ�camera:0����� DSHOW��
+2026-11-24 23:37:29 INFO    ai_camera - �ͻ�����ֹͣ��sent=4 dropped=0 attempts=4
+EXIT 0
+RECORDS 4
+{"recordId": 1, "classroomId": 4, "deviceId": "cam-live-usb", "headCount": 0, "seatCount": 96, "occupancyRate": 0.0, "collectedAt": "2026-11-24T23:37:21+08:00", "source": "REAL", "sequence": 1795534640424}
+{"recordId": 2, "classroomId": 4, "deviceId": "cam-live-usb", "headCount": 1, "seatCount": 96, "occupancyRate": 1.04, "collectedAt": "2026-11-24T23:37:23+08:00", "source": "REAL", "sequence": 1795534640425}
+{"recordId": 3, "classroomId": 4, "deviceId": "cam-live-usb", "headCount": 1, "seatCount": 96, "occupancyRate": 1.04, "collectedAt": "2026-11-24T23:37:26+08:00", "source": "REAL", "sequence": 1795534640426}
+{"recordId": 4, "classroomId": 4, "deviceId": "cam-live-usb", "headCount": 1, "seatCount": 96, "occupancyRate": 1.04, "collectedAt": "2026-11-24T23:37:28+08:00", "source": "REAL", "sequence": 1795534640427}
+CURRENT {"recordId": 4, "classroomId": 4, "deviceId": "cam-live-usb", "headCount": 1, "seatCount": 96, "occupancyRate": 1.04, "collectedAt": "2026-11-24T23:37:28+08:00", "source": "REAL", "sequence": 1795534640427}
+CSV collected_at,head_count,occupancy_rate
+2026-11-24T23:37:21+08:00,0,0.00
+2026-11-24T23:37:23+08:00,1,1.04
+2026-11-24T23:37:26+08:00,1,1.04
+2026-11-24T23:37:28+08:00,1,1.04
+

@@ -1,0 +1,74 @@
+test_duplicate_sequence_is_idempotent (test_api_protocol.BackendProtocolTests.test_duplicate_sequence_is_idempotent) ... ok
+test_get_config (test_api_protocol.BackendProtocolTests.test_get_config) ... ok
+test_negative_head_count_rejected (test_api_protocol.BackendProtocolTests.test_negative_head_count_rejected) ... ok
+test_out_of_order_does_not_overwrite_current (test_api_protocol.BackendProtocolTests.test_out_of_order_does_not_overwrite_current) ... ok
+test_rate_mismatch_rejected (test_api_protocol.BackendProtocolTests.test_rate_mismatch_rejected) ... ok
+test_report_success (test_api_protocol.BackendProtocolTests.test_report_success) ... ok
+test_wrong_token (test_api_protocol.BackendProtocolTests.test_wrong_token) ... ok
+test_channels_last_output_is_supported (test_detector.DetectorTests.test_channels_last_output_is_supported) ... ok
+test_missing_model_reports_actionable_error (test_detector.DetectorTests.test_missing_model_reports_actionable_error) ... ok
+test_nms_suppresses_overlapping_boxes (test_detector.DetectorTests.test_nms_suppresses_overlapping_boxes) ... ok
+test_non_person_class_is_ignored (test_detector.DetectorTests.test_non_person_class_is_ignored) ... ok
+test_single_person_maps_back_to_frame (test_detector.DetectorTests.test_single_person_maps_back_to_frame) ... ok
+test_auth_failure_raises (test_e2e.EndToEndTests.test_auth_failure_raises) ... ok
+test_client_reports_numbers_and_writes_only_numeric_csv (test_e2e.EndToEndTests.test_client_reports_numbers_and_writes_only_numeric_csv) ... 2026-11-24 23:12:27 INFO    ai_camera - 设备配置：教室=A101(4) 座位数=96 建议上报间隔=30.0s 数据过期=300s
+2026-11-24 23:12:27 INFO    ai_camera - 摄像头客户端启动：source=0 detector=mock mode=SIMULATED reportInterval=0.5s
+2026-11-24 23:12:27 INFO    ai_camera - 采样本帧：headCount=1 seatCount=96 occupancyRate=1.04% source=SIMULATED
+2026-11-24 23:12:27 INFO    ai_camera.reporter - 上报成功 sequence=1795533147536 headCount=1 recordId=1 currentUpdated=True
+2026-11-24 23:12:27 INFO    ai_camera - 采样本帧：headCount=2 seatCount=96 occupancyRate=2.08% source=SIMULATED
+2026-11-24 23:12:27 INFO    ai_camera.reporter - 上报成功 sequence=1795533147537 headCount=2 recordId=2 currentUpdated=True
+2026-11-24 23:12:27 INFO    ai_camera - 采样本帧：headCount=2 seatCount=96 occupancyRate=2.08% source=SIMULATED
+2026-11-24 23:12:27 INFO    ai_camera.reporter - 上报成功 sequence=1795533147538 headCount=2 recordId=3 currentUpdated=True
+2026-11-24 23:12:27 INFO    ai_camera - 采样本帧：headCount=1 seatCount=96 occupancyRate=1.04% source=SIMULATED
+2026-11-24 23:12:27 INFO    ai_camera.reporter - 上报成功 sequence=1795533147539 headCount=1 recordId=4 currentUpdated=True
+2026-11-24 23:12:27 INFO    ai_camera - 采样本帧：headCount=1 seatCount=96 occupancyRate=1.04% source=SIMULATED
+2026-11-24 23:12:27 INFO    ai_camera.reporter - 上报成功 sequence=1795533147540 headCount=1 recordId=5 currentUpdated=True
+2026-11-24 23:12:27 INFO    ai_camera - 采样本帧：headCount=2 seatCount=96 occupancyRate=2.08% source=SIMULATED
+2026-11-24 23:12:27 INFO    ai_camera - 达到测试帧数上限 6，退出
+2026-11-24 23:12:27 INFO    ai_camera.reporter - 上报成功 sequence=1795533147541 headCount=2 recordId=6 currentUpdated=True
+2026-11-24 23:12:27 INFO    ai_camera - 客户端已停止：sent=6 dropped=0 attempts=6
+ok
+test_formula_and_rounding (test_occupancy.OccupancyTests.test_formula_and_rounding) ... ok
+test_invalid_source_and_sequence (test_occupancy.OccupancyTests.test_invalid_source_and_sequence) ... ok
+test_invalid_values (test_occupancy.OccupancyTests.test_invalid_values) ... ok
+test_payload_matches_contract (test_occupancy.OccupancyTests.test_payload_matches_contract) ... ok
+test_auth_error_stops_reporting (test_reporter.ReporterTests.test_auth_error_stops_reporting) ... 2026-11-24 23:12:28 ERROR   ai_camera.reporter - 设备鉴权失败，停止上报：HTTP 401 [DEVICE_UNAUTHORIZED]: 设备凭据无效
+ok
+test_queue_is_bounded (test_reporter.ReporterTests.test_queue_is_bounded) ... 2026-11-24 23:12:28 WARNING ai_camera.reporter - 上报队列已满，丢弃最旧结果 sequence=2（上限 2）
+2026-11-24 23:12:28 INFO    ai_camera.reporter - 上报成功 sequence=1 headCount=10 recordId=1 currentUpdated=True
+2026-11-24 23:12:28 INFO    ai_camera.reporter - 上报成功 sequence=3 headCount=10 recordId=1 currentUpdated=True
+2026-11-24 23:12:28 INFO    ai_camera.reporter - 上报成功 sequence=4 headCount=10 recordId=1 currentUpdated=True
+ok
+test_retry_exhausted_drops (test_reporter.ReporterTests.test_retry_exhausted_drops) ... 2026-11-24 23:12:28 WARNING ai_camera.reporter - 上报暂时失败 sequence=1001，第 1/2 次，0.0 秒后重试：temporary network error
+2026-11-24 23:12:28 ERROR   ai_camera.reporter - 上报失败且重试耗尽 sequence=1001（2 次）：temporary network error
+ok
+test_retry_reuses_same_sequence (test_reporter.ReporterTests.test_retry_reuses_same_sequence) ... 2026-11-24 23:12:28 WARNING ai_camera.reporter - 上报暂时失败 sequence=1001，第 1/5 次，0.0 秒后重试：temporary network error
+2026-11-24 23:12:28 WARNING ai_camera.reporter - 上报暂时失败 sequence=1001，第 2/5 次，0.0 秒后重试：temporary network error
+2026-11-24 23:12:28 INFO    ai_camera.reporter - 上报成功 sequence=1001 headCount=10 recordId=1 currentUpdated=True
+ok
+test_validation_error_not_retried (test_reporter.ReporterTests.test_validation_error_not_retried) ... 2026-11-24 23:12:28 ERROR   ai_camera.reporter - 上报被后端拒绝 sequence=1001：HTTP 422 [OCCUPANCY_RATE_MISMATCH]: 占用率不一致
+ok
+test_corrupt_state_recovers (test_sequence_store.SequenceStoreTests.test_corrupt_state_recovers) ... 2026-11-24 23:12:28 WARNING ai_camera.sequence - 序号状态文件不可用，将重新建立：Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+ok
+test_monotonic_and_persistent (test_sequence_store.SequenceStoreTests.test_monotonic_and_persistent) ... ok
+test_state_file_never_contains_token (test_sequence_store.SequenceStoreTests.test_state_file_never_contains_token) ... ok
+test_defaults (test_settings.SettingsTests.test_defaults) ... ok
+test_dotenv_is_loaded (test_settings.SettingsTests.test_dotenv_is_loaded) ... ok
+test_invalid_source_mode (test_settings.SettingsTests.test_invalid_source_mode) ... ok
+test_missing_credentials (test_settings.SettingsTests.test_missing_credentials) ... ok
+test_precedence_config_env_cli (test_settings.SettingsTests.test_precedence_config_env_cli) ... ok
+test_rtsp_credentials_are_masked (test_settings.SettingsTests.test_rtsp_credentials_are_masked) ... ok
+test_token_not_in_repr_or_summary (test_settings.SettingsTests.test_token_not_in_repr_or_summary) ... ok
+test_center_distance_association (test_tracking.TrackerTests.test_center_distance_association) ... ok
+test_confirmation_needs_min_hits (test_tracking.TrackerTests.test_confirmation_needs_min_hits) ... ok
+test_missed_frame_within_timeout_keeps_count (test_tracking.TrackerTests.test_missed_frame_within_timeout_keeps_count) ... ok
+test_one_track_matches_only_one_detection (test_tracking.TrackerTests.test_one_track_matches_only_one_detection) ... ok
+test_return_after_timeout_creates_new_track (test_tracking.TrackerTests.test_return_after_timeout_creates_new_track) ... ok
+test_short_leave_and_return_does_not_double_count (test_tracking.TrackerTests.test_short_leave_and_return_does_not_double_count) ... ok
+test_too_far_detection_is_new_track (test_tracking.TrackerTests.test_too_far_detection_is_new_track) ... ok
+test_two_people_one_frame (test_tracking.TrackerTests.test_two_people_one_frame) ... ok
+
+----------------------------------------------------------------------
+Ran 41 tests in 4.929s
+
+OK

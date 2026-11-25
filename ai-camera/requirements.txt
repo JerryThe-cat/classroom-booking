@@ -1,0 +1,6 @@
+# 运行摄像头所需的 Python 依赖。
+# Linux 无桌面环境时，把 opencv-python 换成 opencv-python-headless。
+numpy>=1.26,<3
+Pillow>=10.0
+opencv-python>=4.9
+onnxruntime>=1.18

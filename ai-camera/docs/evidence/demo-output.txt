@@ -1,0 +1,26 @@
+
+=== 演示结果 ===
+sequence=1795528938362 headCount=1 occupancyRate=1.04 collectedAt=2026-11-24T10:00:00+08:00 recordId=1
+sequence=1795528938363 headCount=2 occupancyRate=2.08 collectedAt=2026-11-24T10:00:00+08:00 recordId=2
+sequence=1795528938364 headCount=2 occupancyRate=2.08 collectedAt=2026-11-24T10:00:01+08:00 recordId=3
+sequence=1795528938365 headCount=1 occupancyRate=1.04 collectedAt=2026-11-24T10:00:01+08:00 recordId=4
+sequence=1795528938366 headCount=1 occupancyRate=1.04 collectedAt=2026-11-24T10:00:02+08:00 recordId=5
+sequence=1795528938367 headCount=2 occupancyRate=2.08 collectedAt=2026-11-24T10:00:02+08:00 recordId=6
+共 6 条上报，CSV：demo-run/logs/occupancy.csv
+汇总：demo-run/summary.json
+2026-11-24 22:02:18 INFO    ai_camera - 设备配置：教室=A101(4) 座位数=96 建议上报间隔=30.0s 数据过期=300s
+2026-11-24 22:02:18 INFO    ai_camera - 摄像头客户端启动：source=0 detector=mock mode=SIMULATED reportInterval=0.5s
+2026-11-24 22:02:18 INFO    ai_camera - 采样本帧：headCount=1 seatCount=96 occupancyRate=1.04% source=SIMULATED
+2026-11-24 22:02:18 INFO    ai_camera.reporter - 上报成功 sequence=1795528938362 headCount=1 recordId=1 currentUpdated=True
+2026-11-24 22:02:18 INFO    ai_camera - 采样本帧：headCount=2 seatCount=96 occupancyRate=2.08% source=SIMULATED
+2026-11-24 22:02:18 INFO    ai_camera.reporter - 上报成功 sequence=1795528938363 headCount=2 recordId=2 currentUpdated=True
+2026-11-24 22:02:18 INFO    ai_camera - 采样本帧：headCount=2 seatCount=96 occupancyRate=2.08% source=SIMULATED
+2026-11-24 22:02:18 INFO    ai_camera.reporter - 上报成功 sequence=1795528938364 headCount=2 recordId=3 currentUpdated=True
+2026-11-24 22:02:18 INFO    ai_camera - 采样本帧：headCount=1 seatCount=96 occupancyRate=1.04% source=SIMULATED
+2026-11-24 22:02:18 INFO    ai_camera.reporter - 上报成功 sequence=1795528938365 headCount=1 recordId=4 currentUpdated=True
+2026-11-24 22:02:18 INFO    ai_camera - 采样本帧：headCount=1 seatCount=96 occupancyRate=1.04% source=SIMULATED
+2026-11-24 22:02:18 INFO    ai_camera - 采样本帧：headCount=2 seatCount=96 occupancyRate=2.08% source=SIMULATED
+2026-11-24 22:02:18 INFO    ai_camera - 达到测试帧数上限 6，退出
+2026-11-24 22:02:18 INFO    ai_camera.reporter - 上报成功 sequence=1795528938366 headCount=1 recordId=5 currentUpdated=True
+2026-11-24 22:02:18 INFO    ai_camera.reporter - 上报成功 sequence=1795528938367 headCount=2 recordId=6 currentUpdated=True
+2026-11-24 22:02:18 INFO    ai_camera - 客户端已停止：sent=6 dropped=0 attempts=6

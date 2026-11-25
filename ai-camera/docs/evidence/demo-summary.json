@@ -1,0 +1,76 @@
+{
+  "exitCode": 0,
+  "elapsedSeconds": 0.109,
+  "records": [
+    {
+      "recordId": 1,
+      "classroomId": 4,
+      "deviceId": "cam-demo-01",
+      "headCount": 1,
+      "seatCount": 96,
+      "occupancyRate": 1.04,
+      "collectedAt": "2026-11-24T10:00:00+08:00",
+      "source": "SIMULATED",
+      "sequence": 1795528938362
+    },
+    {
+      "recordId": 2,
+      "classroomId": 4,
+      "deviceId": "cam-demo-01",
+      "headCount": 2,
+      "seatCount": 96,
+      "occupancyRate": 2.08,
+      "collectedAt": "2026-11-24T10:00:00+08:00",
+      "source": "SIMULATED",
+      "sequence": 1795528938363
+    },
+    {
+      "recordId": 3,
+      "classroomId": 4,
+      "deviceId": "cam-demo-01",
+      "headCount": 2,
+      "seatCount": 96,
+      "occupancyRate": 2.08,
+      "collectedAt": "2026-11-24T10:00:01+08:00",
+      "source": "SIMULATED",
+      "sequence": 1795528938364
+    },
+    {
+      "recordId": 4,
+      "classroomId": 4,
+      "deviceId": "cam-demo-01",
+      "headCount": 1,
+      "seatCount": 96,
+      "occupancyRate": 1.04,
+      "collectedAt": "2026-11-24T10:00:01+08:00",
+      "source": "SIMULATED",
+      "sequence": 1795528938365
+    },
+    {
+      "recordId": 5,
+      "classroomId": 4,
+      "deviceId": "cam-demo-01",
+      "headCount": 1,
+      "seatCount": 96,
+      "occupancyRate": 1.04,
+      "collectedAt": "2026-11-24T10:00:02+08:00",
+      "source": "SIMULATED",
+      "sequence": 1795528938366
+    },
+    {
+      "recordId": 6,
+      "classroomId": 4,
+      "deviceId": "cam-demo-01",
+      "headCount": 2,
+      "seatCount": 96,
+      "occupancyRate": 2.08,
+      "collectedAt": "2026-11-24T10:00:02+08:00",
+      "source": "SIMULATED",
+      "sequence": 1795528938367
+    }
+  ],
+  "recordCount": 6,
+  "outputDir": "demo-run",
+  "csv": "demo-run/logs/occupancy.csv",
+  "state": "demo-run/state/camera-state.json"
+}

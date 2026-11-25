@@ -1,0 +1,4 @@
+后端：http://43.143.4.4
+健康检查：HTTP 200  UP
+匿名访问 AI 配置：HTTP 401  DEVICE_UNAUTHORIZED
+结论：匿名访问被拒绝（符合预期）
