@@ -4,6 +4,7 @@ config.json
 
 # 模型权重
 models/*.onnx
+!models/yolov8n.onnx
 models/*.pt
 models/*.engine
 
